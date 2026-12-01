@@ -1,0 +1,11 @@
+[
+  {
+    "id": "2026-12-benvenuto",
+    "title": { "it": "Benvenuto!", "en": "Welcome!", "es": "¡Bienvenido!" },
+    "text": {
+      "it": "Grazie per aver scaricato il gioco.",
+      "en": "Thanks for downloading the game.",
+      "es": "Gracias por descargar el juego."
+    }
+  }
+]
